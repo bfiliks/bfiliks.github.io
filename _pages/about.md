@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD candidate, University of Illinois Urbana-Champaign
+subtitle: PhD student, School of Information Sciences, University of Illinois Urbana-Champaign
 
 profile:
   align: right
@@ -24,4 +24,4 @@ latest_posts:
 
 <!-- TODO: write your biography here (Markdown). -->
 
-Felix Oke is a PhD candidate at the University of Illinois Urbana-Champaign.
+Felix Oke is a PhD student in the School of Information Sciences at the University of Illinois Urbana-Champaign.
