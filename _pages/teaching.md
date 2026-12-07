@@ -3,7 +3,7 @@ layout: page
 permalink: /teaching/
 title: teaching
 description: Course materials, schedules, and resources for classes taught.
-nav: true
+nav: false # TODO: set to true once this section has content
 nav_order: 6
 calendar: true
 ---

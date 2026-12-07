@@ -2,7 +2,7 @@
 layout: default
 permalink: /blog/
 title: blog
-nav: true
+nav: false # TODO: set to true once this section has content
 nav_order: 1
 pagination:
   enabled: true
