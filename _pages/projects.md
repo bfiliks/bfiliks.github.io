@@ -5,7 +5,6 @@ permalink: /research/
 description: Projects I lead and contribute to.
 nav: true
 nav_order: 2
-display_categories: [principal investigator, project member]
 horizontal: false
 ---
 
