@@ -9,7 +9,7 @@ category: research
 
 **Project Title:** extractVariants: Visualizing Dickinson's Textual Variants
 
-**Project Period:** 2022–2023, Loyola University Chicago; revived 2026
+**Project Period:** 2022–2023 at Loyola University Chicago, revived 2026
 
 **Role:** Project member, with Ria De and Samantha Chipman
 
