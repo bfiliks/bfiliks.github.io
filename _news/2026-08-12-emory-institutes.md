@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Attended the Early Black Press Project's Summer Wiki Pedagogy Institute and the Douglass Day Summer Institute at Emory University.
+Attended the [Early Black Press Project](https://earlyblackpress.org/)'s Summer Wiki Pedagogy Institute and the [Douglass Day](https://douglassday.org/) Summer Institute at Emory University.
