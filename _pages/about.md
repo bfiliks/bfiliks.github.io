@@ -2,11 +2,11 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD student, School of Information Sciences, University of Illinois Urbana-Champaign
+subtitle: PhD student, <a href='https://ischool.illinois.edu/people/felix-oke'>School of Information Sciences</a>, University of Illinois Urbana-Champaign
 
 profile:
   align: right
-  # image: prof_pic.jpg # TODO: add your photo to assets/img/ and uncomment
+  image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info:
 
