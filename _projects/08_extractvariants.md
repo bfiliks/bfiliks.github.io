@@ -2,11 +2,14 @@
 layout: page
 title: "extractVariants"
 description: "computational and editorial comparison of textual variants in Emily Dickinson's poems"
+img: assets/img/projects/dickinsonviz.jpg
 importance: 2
 category: research
 ---
 
 **Project Title:** extractVariants: Visualizing Dickinson's Textual Variants
+
+**Project Period:** 2022–2023, Loyola University Chicago; revived 2026
 
 **Role:** Project member, with Ria De and Samantha Chipman
 
