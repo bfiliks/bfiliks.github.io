@@ -2,14 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD student, <a href='https://ischool.illinois.edu/people/felix-oke'>School of Information Sciences</a>, University of Illinois Urbana-Champaign
+subtitle: PhD student, <a href='https://ischool.illinois.edu/people/felix-oke'>School of Information Sciences</a>, University of Illinois Urbana-Champaign<br>Computational bibliography · African American press and print culture · Archival description
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>felixo2 at illinois.edu</p>
+    <p>felixo2 at illinois dot edu</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page

@@ -2,14 +2,19 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
-nav: false # TODO: set to true once this section has content
-nav_order: 6
-calendar: true
+description:
+nav: true
+nav_order: 3
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+### University of Illinois Urbana-Champaign
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+Teaching Assistant, School of Information Sciences
 
-{% include courses.liquid %}
+- **IS 101: Introduction to Information Sciences** (two discussion sections), Fall 2026 and Spring 2027
+- **IS 439: Web Development Using Application Frameworks**, Spring 2026
+- **IS 477: Data Management, Curation and Reproducibility**, Fall 2025
+
+### Anchor University Lagos, Nigeria
+
+Lecturer, courses in English and literature integrating digital tools, 2017–2022

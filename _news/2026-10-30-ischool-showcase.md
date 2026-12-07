@@ -1,0 +1,8 @@
+---
+layout: post
+date: 2026-10-30
+inline: true
+related_posts: false
+---
+
+Presented the poster "Rhetorical and Argumentative Structure Mining in Privacy Adjudication" with Isaac Haizel at the iSchool Research Showcase.
