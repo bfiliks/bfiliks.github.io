@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD student, <a href='https://ischool.illinois.edu/people/felix-oke'>School of Information Sciences</a>, University of Illinois Urbana-Champaign<br>Computational bibliography · African American press and print culture · Archival description
+subtitle: PhD student, <a href='https://ischool.illinois.edu/'>School of Information Sciences</a>, University of Illinois Urbana-Champaign<br>Computational bibliography · American press and print culture · Archival description
 
 profile:
   align: right
