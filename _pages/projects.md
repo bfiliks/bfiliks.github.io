@@ -2,7 +2,7 @@
 layout: page
 title: research
 permalink: /research/
-description: Projects I lead and contribute to.
+description: My research projects in computational bibliography, digital libraries, and textual studies.
 nav: true
 nav_order: 2
 horizontal: false
