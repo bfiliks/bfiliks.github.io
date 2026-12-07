@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD student, <a href='https://ischool.illinois.edu/'>School of Information Sciences</a>, University of Illinois Urbana-Champaign<br>Computational bibliography · American press and print culture · Archival description
+subtitle: PhD student, <a href='https://ischool.illinois.edu/'>School of Information Sciences</a>, University of Illinois Urbana-Champaign<br>Computational bibliography · Nineteenth-century American press · Archival description
 
 profile:
   align: right
@@ -25,7 +25,7 @@ latest_posts:
 
 <!-- Draft bio (Claude, 7 Dec 2026), modeled on the about-page samples: rewrite freely. -->
 
-I am a PhD student in Information Sciences at the [School of Information Sciences](https://ischool.illinois.edu/) (iSchool) at the University of Illinois Urbana-Champaign, where I am advised by [Ryan Cordell](https://ryancordell.org/). I also teach as a teaching assistant in the iSchool.
+I am a PhD student in Information Sciences at the [School of Information Sciences](https://ischool.illinois.edu/) (iSchool) at the University of Illinois Urbana-Champaign, where I am advised by [Ryan Cordell](https://ryancordell.org/).
 
 My research brings computational bibliography to the nineteenth-century American press and to the digital libraries that now hold it. I study how historical newspapers and print culture are described, digitized and revised in collections such as the Library of Congress's Chronicling America, drawing on archival description, linked data and natural language processing. My current project recovers the revision history of Chronicling America's title essays from web archives, released as a dataset with a data paper in the [_Journal of Open Humanities Data_](https://doi.org/10.5334/johd.691). In January 2027 I will join the American Antiquarian Society's [Scholars' Workshop in Early African American Print](https://www.americanantiquarian.org/programs-events/scholars-workshop-early-african-american-print).
 
