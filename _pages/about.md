@@ -8,11 +8,6 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: true # crops the image to make it circular
-  more_info: >
-    <div style="text-align: center; font-size: 0.8rem">
-      <p>614 E Daniel Street #5029</p>
-      <p>Champaign, IL 61820</p>
-    </div>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -33,3 +28,5 @@ I am a PhD student in the [School of Information Sciences](https://ischool.illin
 My research brings computational bibliography to the nineteenth-century American press and to the digital libraries that now hold it. I study how historical newspapers and print culture are described, digitized and revised in collections such as the Library of Congress's [Chronicling America](https://www.loc.gov/collections/chronicling-america/), drawing on archival description, linked data and natural language processing. [My current project](/projects/01_title_essays/) recovers the revision history of Chronicling America's title essays from web archives, released as a dataset with a data paper in the [_Journal of Open Humanities Data_](https://doi.org/10.5334/johd.691). In January 2027 I will join the American Antiquarian Society's [Scholars' Workshop in Early African American Print](https://www.americanantiquarian.org/programs-events/scholars-workshop-early-african-american-print).
 
 Before Illinois, I was a research fellow at Loyola University Chicago's [Center for Textual Studies and Digital Humanities](https://www.luc.edu/ctsdh/), where I earned an MA in Digital Humanities, and a lecturer in English and literature at Anchor University Lagos, Nigeria. I also hold an MA in English from the University of Ibadan. I have served as a topic editor for [_Reviews in Digital Humanities_](https://reviewsindh.pubpub.org/) and as a peer reviewer for the same journal.
+
+I am glad to hear from anyone working on historical newspapers, digital libraries or archival description. You can reach me at felixo2 at illinois dot edu.
