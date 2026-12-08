@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD student, <a href='https://ischool.illinois.edu/'>School of Information Sciences</a>, University of Illinois Urbana-Champaign<br>Computational bibliography · Nineteenth-century American press · Archival description
+subtitle: PhD student, <a href='https://ischool.illinois.edu/'>iSchool</a>, UIUC<br>Computational bibliography · Nineteenth-century American press · Archival description
 
 profile:
   align: right
