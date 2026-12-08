@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <div style="text-align: center">
+    <div style="text-align: center; font-size: 0.8rem">
       <p>614 E Daniel Street #5029</p>
       <p>Champaign, IL 61820</p>
     </div>
