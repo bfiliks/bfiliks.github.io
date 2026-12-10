@@ -2,7 +2,7 @@
 sitemap: false
 layout: default
 permalink: /blog/
-title: blog
+title: notes
 nav: false # TODO: set to true once this section has content
 nav_order: 1
 pagination:
