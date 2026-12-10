@@ -11,7 +11,7 @@ category: research
 
 **Project Period:** 2022–2023 at Loyola University Chicago, revived 2026
 
-**Role:** Project member, with Ria De and Samantha Chipman
+**Collaborators:** Ria De and Samantha Chipman
 
 Computational and editorial comparison of textual variants in Emily Dickinson's poems.
 
