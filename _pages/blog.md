@@ -1,10 +1,9 @@
 ---
-sitemap: false
 layout: default
 permalink: /blog/
 title: notes
-nav: false # TODO: set to true once this section has content
-nav_order: 1
+nav: true
+nav_order: 4
 pagination:
   enabled: true
   collection: posts
