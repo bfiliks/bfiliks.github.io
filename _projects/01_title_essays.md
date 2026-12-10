@@ -18,6 +18,8 @@ Chronicling America, the Library of Congress's collection of digitized historic 
 
 **Research within the project**
 
+Two studies build on this work. AI4TitleEssays compares title essays drafted with AI against those written by specialists. Title Essays in the Wild traces where the essays are quoted and reused beyond Chronicling America, beginning with scholarship.
+
 {% assign subprojects = site.projects | where: "parent", "01_title_essays" | sort: "importance" %}
 
 <div class="projects">
