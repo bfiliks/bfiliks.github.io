@@ -5,6 +5,7 @@ description: "Coming soon!"
 img: assets/img/projects/essay10_washington_times_2017.jpg
 importance: 4
 category: research
+parent: 01_title_essays
 ---
 
 {% include figure.liquid loading="eager" path="assets/img/projects/essay10_washington_times_2017.jpg" title="Chronicling America's title essay for the Washington Times, 2017" class="img-fluid rounded z-depth-1" %}

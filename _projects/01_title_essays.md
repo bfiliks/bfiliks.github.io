@@ -21,3 +21,15 @@ Chronicling America, the Library of Congress's collection of digitized historic 
 - Data paper: [Archived Title Essays from Chronicling America, 2010–2025](https://doi.org/10.5334/johd.691), _Journal of Open Humanities Data_ 12 (2026)
 - Dataset: [Archived Title Essays from Chronicling America, 2010–2025](https://doi.org/10.5281/zenodo.24097556), Zenodo, version 1.2.0
 - Workshop paper: "Auditing Unversioned Archival Description from Outside," [11th Computational Archival Science Workshop](https://ai-collaboratory.net/cas/cas-workshops/ieee-big-data-2026-cas-11/), IEEE Big Data 2026 (forthcoming)
+
+**Research within the project**
+
+{% assign subprojects = site.projects | where: "parent", "01_title_essays" | sort: "importance" %}
+
+<div class="projects">
+  <div class="row row-cols-1 row-cols-md-2">
+    {% for project in subprojects %}
+      {% include projects.liquid %}
+    {% endfor %}
+  </div>
+</div>
