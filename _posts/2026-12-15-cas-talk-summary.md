@@ -2,7 +2,7 @@
 layout: post
 title: "What web archives can tell us about revised description: my CAS #11 talk"
 date: 2026-12-15 17:00:00
-description: a summary of my talk at the 11th Computational Archival Science Workshop, IEEE Big Data 2026
+description: how much of a digital library's revision history web archives can recover
 related_posts: false
 ---
 
