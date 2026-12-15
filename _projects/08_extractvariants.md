@@ -19,4 +19,5 @@ Computational and editorial comparison of textual variants in Emily Dickinson's 
 
 - Site: [Dickinsonviz: Visualizing Dickinson's Textual Variants](https://ctsdh.org/dickinsonviz/index/index)
 - Code: [github.com/bfiliks/extractVariants](https://github.com/bfiliks/extractVariants)
+- MA capstone: "ExtractV: Visualizing Dickinson's Variables," Digital Humanities MA, 2023, listed among the [CTSDH alumni capstone projects](https://www.luc.edu/ctsdh/studentlife/meetourstudents/)
 - Data: [TEI Transcriptions from the Emily Dickinson Archive, Downloaded June 2023](https://doi.org/10.5281/zenodo.10316549), Zenodo
