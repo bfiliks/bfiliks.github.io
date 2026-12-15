@@ -13,8 +13,6 @@ category: research
 
 **Collaborators:** Ria De and Samantha Chipman
 
-Computational and editorial comparison of textual variants in Emily Dickinson's poems.
-
 **Outputs**
 
 - Site: [Dickinsonviz: Visualizing Dickinson's Textual Variants](https://ctsdh.org/dickinsonviz/index/index)
