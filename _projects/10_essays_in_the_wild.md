@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Title Essays in the Wild"
-description: "Coming soon!"
+description: "tracing where Chronicling America's title essays are quoted and reused"
 img: assets/img/projects/essay10_washington_times_2017.jpg
 importance: 4
 category: research

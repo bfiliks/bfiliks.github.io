@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "AI4TitleEssays"
-description: "Coming soon!"
+description: "testing whether AI can draft title essays for newspapers that lack them"
 img: assets/img/projects/freeman_masthead_1892.jpg
 importance: 3
 category: research
