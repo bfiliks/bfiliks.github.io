@@ -7,8 +7,6 @@ importance: 1
 category: research
 ---
 
-**Project Title:** Chronicling America Title Essays
-
 **Project Period:** 2026–present
 
 Chronicling America, the Library of Congress's collection of digitized historic newspapers, attaches a short title essay to most of its newspapers. Each essay is a history of the paper written by a state partner. The essays are revised in place, and earlier wording leaves no public trace. This project recovers that history from web archives and asks how library descriptions of collections are written and revised. Its first output is a dataset of 3,057 dated versions of 1,913 essays, recovered from 4,847 Wayback Machine captures made between 2010 and 2025 and described in a data paper in the _Journal of Open Humanities Data_. A workshop paper for CAS #11 tests how precisely web archives can recover a digital library's revisions.
