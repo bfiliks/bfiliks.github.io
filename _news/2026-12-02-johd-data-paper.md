@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-My data paper on archived Chronicling America title essays is out in the [Journal of Open Humanities Data](https://doi.org/10.5334/johd.691).
+Published a data paper on archived Chronicling America title essays in the [_Journal of Open Humanities Data_](https://doi.org/10.5334/johd.691).
