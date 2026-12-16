@@ -23,7 +23,7 @@ latest_posts:
 
 <!-- Draft bio (Claude, 7 Dec 2026), modeled on the about-page samples: rewrite freely. -->
 
-I am a PhD student in the [School of Information Sciences](https://ischool.illinois.edu/) at the University of Illinois Urbana-Champaign, where I am advised by [Ryan Cordell](https://ischool.illinois.edu/people/ryan-cordell).
+I am a PhD student in the [School of Information Sciences](https://ischool.illinois.edu/) at the University of Illinois Urbana-Champaign, where I am advised by Prof. [Ryan Cordell](https://ischool.illinois.edu/people/ryan-cordell).
 
 My research brings computational bibliography to the nineteenth-century American press and to the digital libraries that now hold it. I study how historical newspapers and print culture are described, digitized and revised in collections such as the Library of Congress's [Chronicling America](https://www.loc.gov/collections/chronicling-america/), drawing on archival description, linked data and natural language processing. [My current project](/projects/01_title_essays/) recovers the revision history of Chronicling America's title essays from web archives. The data are released with a data paper in the [_Journal of Open Humanities Data_](https://doi.org/10.5334/johd.691). In January 2027 I will join the American Antiquarian Society's [Scholars' Workshop in Early African American Print](https://www.americanantiquarian.org/programs-events/scholars-workshop-early-african-american-print).
 
