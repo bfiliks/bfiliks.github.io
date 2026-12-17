@@ -15,6 +15,16 @@ nav_order: 1
 
 <div class="publications">
 
-{% bibliography %}
+<h2>Peer-reviewed publications</h2>
+
+{% bibliography --group_by none --query @*[pubsection=papers] %}
+
+<h2>Datasets</h2>
+
+{% bibliography --group_by none --query @*[pubsection=data] %}
+
+<h2>Workshops and teaching materials</h2>
+
+{% bibliography --group_by none --query @*[pubsection=other] %}
 
 </div>
